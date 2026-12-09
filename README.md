@@ -67,3 +67,8 @@ build/pocsag_cli baseband.wav --offset 37500   # SDR++ I/Q recording; offset = c
 | `cli/` | Offline decoder |
 | `tests/` | Unit and loopback tests |
 | `windows/` | Windows build script |
+
+## License
+
+MIT, see [LICENSE](LICENSE). The module is loaded into SDR++, which is GPL-3.0: a built `.so`/`.dll` combined with
+SDR++ is distributed under SDR++'s terms, which MIT permits.
